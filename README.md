@@ -51,7 +51,7 @@
 Màn hình quản trị (`FormDashboard`) đóng vai trò khung chính, các chức năng được nhúng vào panel nội dung dưới dạng form con. Dashboard tách thành hai lớp `DashboardDAL` và `DashboardBUS`; các form còn lại truy vấn qua lớp tiện ích `Class_QLKS` (tạo kết nối, tải dữ liệu, lấy giá trị đơn, chặn nhập ký tự không phải số). Các câu lệnh có điều kiện đều dùng tham số hoá (`SqlParameter`).
 
 ```
-BTL_LTTQ/
+Hotel-Management-WinForms/
 ├── Login/         # FormLogin, FormCAGuest (khách tự tạo tài khoản)
 ├── Dashboard/     # FormDashboard (khung chính + thống kê, biểu đồ)
 ├── Room/          # FormRooms, FormAddRoom, FormOrderService
@@ -88,9 +88,9 @@ Cơ sở dữ liệu `QLKS` gồm 8 bảng. Cấu trúc dưới đây được t
 
 1. Clone dự án:
    ```bash
-   git clone https://github.com/NMT205/BTL_LTTQ-Nhom12.git
+   git clone https://github.com/NMT205/Hotel-Management-WinForms.git
    ```
-2. Mở `BTL_LTTQ.sln` bằng Visual Studio.
+2. Mở `Hotel-Management-WinForms.sln` bằng Visual Studio.
 3. **Chuẩn bị cơ sở dữ liệu.** File `QLKS.mdf` không nằm trong repository (bị loại bởi `.gitignore`). Ứng dụng gắn file này từ thư mục chạy (`bin\Debug\QLKS.mdf`) qua LocalDB, nên bạn cần tự tạo cơ sở dữ liệu `QLKS` với các bảng ở mục trên và đặt vào dự án trước khi chạy. Cần có ít nhất một tài khoản `Role = 1` để đăng nhập với tư cách nhân viên.
 4. Nhấn **F5** để build và chạy. Màn hình đầu tiên là đăng nhập.
 
@@ -103,6 +103,9 @@ Cơ sở dữ liệu `QLKS` gồm 8 bảng. Cấu trúc dưới đây được t
 
 ## Tác giả
 
-Ngô Minh Tuấn
+Bài tập lớn học phần LTTQ, nhóm 12.
+
+<!-- Thêm tên các thành viên và vai trò của bạn trong nhóm, ví dụ:
+- Nguyễn Văn A: phụ trách module Đặt phòng và Hoá đơn -->
 
 Repository: [NMT205](https://github.com/NMT205)
