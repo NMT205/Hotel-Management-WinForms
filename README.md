@@ -103,9 +103,6 @@ Cơ sở dữ liệu `QLKS` gồm 8 bảng. Cấu trúc dưới đây được t
 
 ## Tác giả
 
-Bài tập lớn học phần LTTQ, nhóm 12.
-
-<!-- Thêm tên các thành viên và vai trò của bạn trong nhóm, ví dụ:
-- Nguyễn Văn A: phụ trách module Đặt phòng và Hoá đơn -->
+Ngô Minh Tuấn
 
 Repository: [NMT205](https://github.com/NMT205)
